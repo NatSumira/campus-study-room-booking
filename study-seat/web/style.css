@@ -1,0 +1,99 @@
+*{box-sizing:border-box}
+:root{font:15px/1.55 "Microsoft YaHei",sans-serif;background:#f5f7f5;color:#192e2b;--green:#126654;--line:#dfe6e2;--muted:#657872}
+button,input{font:inherit;color:inherit;border:0;border-radius:9px;background:none}
+button,small,.brand,.row,.user,.bar,.title,.tools,.actions,.note,.ticket,.legend,nav,.footer b,.place b{display:flex;align-items:center;gap:8px}
+button{justify-content:center;cursor:pointer;padding:9px 14px;font-weight:500;transition:.15s}
+button:hover:not(:disabled){background:#e6f2eb;color:#165f4f}
+button:disabled{cursor:default;opacity:.48}
+b,strong{font-weight:650}
+h1,h2,h3,p{margin:0}
+h1{font-size:29px;letter-spacing:1px}
+h2{font-size:24px}h3{font-size:17px}
+small,.note{color:var(--muted);font-size:13px;gap:5px}
+header,.card,.outline{background:white;border:1px solid var(--line)}
+header{border-width:0 0 1px}
+.bar,main{width:min(1060px,94%);margin:auto}
+.bar,.title,.row,.place b{justify-content:space-between}
+.bar{height:70px}
+.brand{font-size:20px;letter-spacing:1px;gap:10px}
+i{background:var(--green);color:white;border-radius:11px;padding:8px;display:flex}
+nav{margin-right:auto;margin-left:40px;gap:18px}
+nav button{border-radius:0;height:70px;border-bottom:3px solid transparent;padding:3px 6px 0}
+.on{border-color:var(--green);color:var(--green);font-weight:700}
+.user{color:var(--muted);font-size:14px}
+main{padding:28px 0 50px}
+.title{margin-bottom:20px}
+.eyebrow{color:var(--green);font-size:11px;font-weight:700;letter-spacing:2px;margin-bottom:3px}
+.card{border-radius:16px;padding:22px;box-shadow:0 2px 4px #23473704}
+.primary,.chosen{color:white;background:var(--green)}
+.primary{padding:11px 21px}
+.primary:hover:not(:disabled),.chosen:hover:not(:disabled){background:#084e40;color:white}
+.outline{font-size:14px;padding:7px 14px}
+input{border:1px solid #ccd8d2;padding:10px 14px;background:white;min-width:0}
+.login{display:grid;grid-template-columns:1fr 410px;align-items:center;min-height:78vh;gap:40px;max-width:930px}
+.intro h1{font-size:46px;margin:18px 0;font-family:SimSun,serif;line-height:1.4}
+.intro p{color:var(--muted)}
+.books{margin-top:48px;display:flex;align-items:end;gap:4px;border-bottom:5px solid #214a42;width:310px;color:#da9332}
+.books span{height:76px;width:16px;border-radius:3px 3px 0 0;background:#296e5c;border-top:6px double #e4ead8}
+.books span:nth-child(2n){background:#99b2a5;height:63px}
+.books span:nth-child(3n){background:#e5ac56;height:80px;width:23px}
+.books span:nth-child(5){transform:rotate(-14deg);margin:0 8px}
+.books svg{margin-left:auto}
+.sign{padding:38px}
+.sign label,.sign input,.sign .primary{display:block;width:100%;margin-top:22px}
+.sign input{margin-top:7px}
+.sign .primary{display:flex}
+.link{margin-top:12px;width:100%;font-size:14px;color:var(--green)}
+.filters{padding:15px 20px;margin-bottom:22px}
+.days,.slots,.grid,.rooms,.stats,.layout{display:grid;gap:12px}
+.days{grid-template-columns:repeat(7,1fr)}
+.days button{padding:10px 0;font-size:14px}
+.days b{font-family:Arial}
+.slots{grid-template-columns:repeat(3,1fr);margin-top:13px;padding-top:13px;border-top:1px solid var(--line)}
+.slots button{font-size:14px;border:1px solid var(--line)}
+.slots .chosen{color:var(--green);border-color:#549683;background:#e6f4ed;font-weight:bold}
+.layout{grid-template-columns:270px 1fr;gap:22px}
+aside h3{display:flex;justify-content:space-between;margin:2px 0 12px}
+.place{width:100%;display:block;padding:16px 20px;text-align:left;margin-bottom:12px}
+.place b{font-size:16px;margin-bottom:5px}
+.current{border-color:#35806e;background:#eef8f2;box-shadow:inset 0 0 0 .5px var(--green);color:var(--green)}
+.meter{height:5px;border-radius:4px;background:#e0e8e5;margin:14px 0 5px;overflow:hidden}
+.meter div{background:#42947a;height:100%;border-radius:4px}
+.map{padding:20px 28px}
+.legend{gap:16px;font-size:12px;color:var(--muted)}
+.legend span:before{content:'';display:inline-block;width:11px;height:11px;border-radius:3px;background:#f4fbf7;border:1px solid #8ebaaa;vertical-align:-2px;margin-right:5px}
+.legend span:nth-child(2):before,.grid button:disabled{background:#e9ecec;color:#95a09d;border-color:#e9ecec;opacity:1}
+.legend span:last-child:before,.grid .chosen{background:var(--green);color:white;border-color:var(--green)}
+.stage{width:45%;margin:16px auto 18px;background:#f2f4f3;color:var(--muted);border-top:2px solid #cedad5;border-radius:4px 4px 12px 12px;text-align:center;font-size:12px;letter-spacing:5px;line-height:24px}
+.grid{grid-template-columns:repeat(3,1fr) .45fr repeat(3,1fr);max-width:510px;margin:auto;gap:9px 14px}
+.grid button:nth-child(6n+4){grid-column:5}
+.grid button{padding:7px 0;font:600 14px Arial;border:1px solid #a3cbbb;border-bottom-width:3px;color:#24624e;background:#f4fbf7;border-radius:8px}
+.footer{margin-top:20px;border-top:1px solid var(--line);padding-top:16px}
+.footer small,.ticket small,.rooms small{margin-top:4px}
+.note{margin:18px 0}
+.tools{margin-bottom:20px;flex-wrap:wrap}
+.stats{grid-template-columns:repeat(4,1fr);margin-bottom:24px}
+.stats strong{display:block;font:600 30px/1.5 Arial;color:var(--green)}
+.stats div{font-size:14px;color:var(--muted)}
+.rooms{grid-template-columns:repeat(3,1fr);margin:12px 0 24px}
+.rooms .row{margin-top:16px;color:var(--green);font-size:14px}
+.ticket,.empty{margin-top:12px}
+.ticket{justify-content:space-between;flex-wrap:wrap}
+.ticket>div:first-child{min-width:27%}
+.actions{min-width:180px;justify-content:end}
+.badge{border-radius:6px;padding:4px 10px;background:#eef0ef;color:var(--muted);font-size:13px}
+.BOOKED{background:#fff3d7;color:#89571a}.IN_USE{background:#e5f4eb;color:var(--green)}.MISSED{color:#a7412d;background:#fbeee9}
+.toast{position:fixed;top:16px;left:50%;transform:translateX(-50%);padding:12px 24px;border-radius:9px;background:#174e43;color:white;box-shadow:0 5px 20px #20414322;z-index:4}
+.bad{background:#a7442a}
+@media(max-width:780px){
+ .login,.layout,.rooms{grid-template-columns:1fr}.books,.eyebrow,.intro p,.brand i{display:none}
+ .intro h1{font-size:26px;text-align:center}.login{gap:6px}.sign{padding:22px}
+ .bar,.brand,nav,.user{gap:4px;font-size:13px;margin:0}.bar{margin:auto}
+ nav button,.user button{padding:5px}.user{max-width:28%;overflow-wrap:anywhere}
+ .days,.slots,.grid{gap:5px}.days button,.slots button{flex-direction:column;font-size:12px;gap:2px;padding:6px 0}
+ .slots svg{display:none}.card{padding:14px}.filters{padding:10px}.layout{gap:4px}
+ .place{padding:10px;margin-bottom:7px}.place b{font-size:14px}.place small{display:inline-flex;margin-right:8px}
+ .meter{display:none}.legend{gap:5px}.stats{grid-template-columns:1fr 1fr}
+ .row{flex-wrap:wrap}.map h3{font-size:15px}.primary{padding:10px 12px;font-size:14px}
+ .note{display:block}.toast{width:85%;text-align:center}.ticket{gap:12px;font-size:14px}
+}
